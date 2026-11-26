@@ -1,11 +1,218 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="De Nacht van Zonnepit: samen eten, spelen en geven voor vzw Lichtpuntje."
+  >
+
+  <title>Nacht van Zonnepit</title>
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+  <a class="skip-link" href="#inhoud">Naar de inhoud</a>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="logo" href="index.html">
+        <span class="logo-sun" aria-hidden="true">☀</span>
+        Zonnepit
+      </a>
+
+      <nav aria-label="Hoofdnavigatie">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="het-verhaal.html">Het verhaal</a>
+        <a href="de-avond.html">De avond</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="ploeg-inschrijven.html">Meedoen</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhoud">
+
+    <!-- TITEL EN FOTO -->
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow">Vijftiende editie</p>
+
+        <h1>Nacht van<br>Zonnepit</h1>
+
+        <p class="hero-description">
+          Eén avond samen eten, spelen en geven.
+          Alles wat we ophalen gaat naar vzw Lichtpuntje,
+          tegen eenzaamheid bij ouderen.
+        </p>
+
+        <div class="event-information">
+          <p>
+            <strong>
+              <time datetime="2026-12-12">
+                Zaterdag 12 december 2026
+              </time>
+            </strong>
+          </p>
+
+          <p>
+            Parochiezaal De Zonnehof,<br>
+            Kerkstraat 14, Zonnedorp
+          </p>
+
+          <p>Deuren open om 18.00 uur</p>
+        </div>
+
+        <div class="hero-buttons">
+          <a class="button" href="ploeg-inschrijven.html">
+            Schrijf je ploeg in
+          </a>
+
+          <a class="button button-outline" href="het-verhaal.html">
+            Lees het verhaal
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="foto-home.png"
+          alt="Sfeerbeeld van vrienden aan een feestelijk gedekte tafel."
+          fetchpriority="high"
+        >
+
+        <div class="edition-badge">
+          <span>15<sup>e</sup></span>
+          editie
+        </div>
+      </div>
+    </section>
+
+    <!-- OPGEHAALD BEDRAG -->
+    <section class="donation" aria-labelledby="donation-title">
+      <div class="container donation-content">
+        <h2 id="donation-title">Tot nu toe opgehaald</h2>
+
+        <!-- Pas hier het bedrag aan. -->
+        <p class="donation-amount">€ —</p>
+
+        <p class="donation-beneficiary">
+          voor vzw Lichtpuntje
+        </p>
+
+        <!-- Pas bij elke wijziging ook de datum en het uur aan. -->
+        <p class="donation-updated">
+          Bijgewerkt op: nog niet beschikbaar.
+        </p>
+      </div>
+    </section>
+
+    <!-- INLEIDING -->
+    <section class="introduction container">
+      <h2>Samen maken we het verschil</h2>
+
+      <p>
+        De Nacht van Zonnepit is een benefietavond in Zonnedorp.
+        Ploegen van vrienden, familie en collega's nemen samen
+        deel aan het programma van de avond. Er is eten en drank,
+        er is muziek, en op het einde maken we samen de opbrengst bekend.
+      </p>
+
+      <dl class="statistics">
+        <div>
+          <dt>bezoekers vorig jaar</dt>
+          <dd>400+</dd>
+        </div>
+
+        <div>
+          <dt>ploegen vorig jaar</dt>
+          <dd>22</dd>
+        </div>
+
+        <div>
+          <dt>jaar Nacht van Zonnepit</dt>
+          <dd>15</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- DRIE BLOKKEN -->
+    <section class="cards container" aria-label="Meedoen en steunen">
+      <article class="card">
+        <span class="card-symbol" aria-hidden="true">☀</span>
+
+        <h2>Doe mee met een ploeg</h2>
+
+        <p>
+          Schrijf je met vrienden, familie of collega's in als ploeg.
+          Zo weten wij wie er komt en kunnen we jullie samen
+          aan één tafel zetten.
+        </p>
+
+        <a href="ploeg-inschrijven.html">
+          Naar de inschrijving
+        </a>
+      </article>
+
+      <article class="card">
+        <span class="card-symbol" aria-hidden="true">☀</span>
+
+        <h2>Steun de avond als sponsor</h2>
+
+        <p>
+          Zonder sponsors geen Nacht van Zonnepit.
+          Op onze site staat je naam of logo bij de andere sponsors.
+        </p>
+
+        <a href="sponsors.html">
+          Bekijk de sponsors
+        </a>
+      </article>
+
+      <article class="card">
+        <span class="card-symbol" aria-hidden="true">♡</span>
+
+        <h2>Waarvoor we ophalen</h2>
+
+        <p>
+          Dit jaar gaat de opbrengst naar vzw Lichtpuntje.
+          Zij zetten zich in tegen eenzaamheid bij ouderen
+          in onze regio.
+        </p>
+
+        <a href="het-verhaal.html#lichtpuntje">
+          Meer over vzw Lichtpuntje
+        </a>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- VOETTEKST -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <a class="logo footer-logo" href="index.html">
+          <span class="logo-sun" aria-hidden="true">☀</span>
+          Zonnepit
+        </a>
+
+        <p class="footer-tagline">
+          Samen voor een warmer Zonnedorp
+        </p>
+      </div>
+
+      <nav aria-label="Navigatie voettekst">
+        <a href="index.html">Home</a>
+        <a href="het-verhaal.html">Het verhaal</a>
+        <a href="de-avond.html">De avond</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="ploeg-inschrijven.html">Meedoen</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
