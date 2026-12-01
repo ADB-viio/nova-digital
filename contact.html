@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Een vraag over de Nacht van Zonnepit? Neem contact op met het feestcomité.">
+  <meta name="theme-color" content="#0b3d2f">
+  <title>Contact — Nacht van Zonnepit</title>
+  <link rel="stylesheet" href="css/algemeen.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/voettekst.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhoud">Naar de inhoud</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Zonnepit, homepagina">
+        <svg class="brand-sun" viewBox="0 0 76 48" fill="none" aria-hidden="true"><path d="M4 43h68M15 40a23 23 0 0 1 46 0M38 3v9M12 14l7 7M64 14l-7 7M3 29l9 3M73 29l-9 3M25 6l3 8M51 6l-3 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <span>Zonnepit</span>
+      </a>
+      <nav class="main-nav" aria-label="Hoofdnavigatie">
+        <a href="index.html">Home</a>
+        <a href="het-verhaal.html">Het verhaal</a>
+        <a href="de-avond.html">De avond</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="ploeg-inschrijven.html">Meedoen</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhoud">
+    <section class="contact-hero container" aria-labelledby="contact-titel">
+      <div class="contact-hero-copy">
+        <p class="eyebrow">Nacht van Zonnepit</p>
+        <h1 id="contact-titel">We horen<br>graag van je.</h1>
+        <p class="contact-lead">Een vraag over de avond, je ploeg of sponsoring? Stuur ons een bericht. We helpen je graag verder.</p>
+      </div>
+      <img class="contact-photo" src="img/verhaal-bloemen.png" alt="Sfeerbeeld van zonnebloemen en kaarsen op een feestelijke tafel." width="1717" height="916">
+    </section>
+
+    <section class="contact-section container" aria-labelledby="bericht-titel">
+      <aside class="contact-information" aria-labelledby="contactgegevens-titel">
+        <svg class="contact-mail-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="5" y="10" width="38" height="28" rx="3"/><path d="m6 12 18 14 18-14"/></svg>
+        <h2 id="contactgegevens-titel">Een berichtje<br>is zo gestuurd.</h2>
+        <p>Je kunt het formulier invullen of ons rechtstreeks mailen.</p>
+        <a class="contact-email" href="mailto:milo.clerinx@leerling.viio.be">milo.clerinx@leerling.viio.be</a>
+        <div class="contact-event">
+          <p class="contact-small-title">Tot op de Nacht van Zonnepit</p>
+          <p><time datetime="2026-12-12">Zaterdag 12 december 2026</time></p>
+          <p>Parochiezaal De Zonnehof<br>Kerkstraat 14, Zonnedorp</p>
+          <p>Deuren open om 18.00 uur</p>
+        </div>
+      </aside>
+
+      <div class="contact-form-area">
+        <h2 id="bericht-titel">Stuur ons een bericht</h2>
+        <p class="contact-form-intro" id="formulier-uitleg">Vul alle velden in. Daarna opent je mailprogramma met je bericht. Je verstuurt de e-mail daar zelf.</p>
+
+        <form id="contact-form" action="mailto:milo.clerinx@leerling.viio.be" method="post" enctype="text/plain" aria-describedby="formulier-uitleg privacy-uitleg">
+          <div class="contact-field-row">
+            <div class="contact-field">
+              <label for="naam">Je naam</label>
+              <input id="naam" name="naam" type="text" autocomplete="name" maxlength="100" required aria-describedby="naam-error">
+              <p class="field-error" id="naam-error" hidden></p>
+            </div>
+            <div class="contact-field">
+              <label for="email">Je e-mailadres</label>
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="email-error">
+              <p class="field-error" id="email-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="contact-field">
+            <label for="onderwerp">Onderwerp</label>
+            <select id="onderwerp" name="onderwerp" required aria-describedby="onderwerp-error">
+              <option value="">Kies een onderwerp</option>
+              <option value="Algemene vraag">Algemene vraag</option>
+              <option value="Vraag over mijn ploeg">Vraag over mijn ploeg</option>
+              <option value="Sponsor worden">Sponsor worden</option>
+              <option value="Praktische vraag over de avond">Praktische vraag over de avond</option>
+              <option value="Andere vraag">Andere vraag</option>
+            </select>
+            <p class="field-error" id="onderwerp-error" hidden></p>
+          </div>
+
+          <div class="contact-field">
+            <label for="bericht">Je bericht</label>
+            <textarea id="bericht" name="bericht" rows="7" maxlength="2000" required aria-describedby="bericht-hint bericht-error"></textarea>
+            <p class="field-hint" id="bericht-hint">Maximaal 2.000 tekens.</p>
+            <p class="field-error" id="bericht-error" hidden></p>
+          </div>
+
+          <p class="contact-validation-summary" id="validation-summary" role="alert" hidden></p>
+          <button class="button contact-submit" type="submit">Open je mailprogramma</button>
+          <p class="contact-privacy" id="privacy-uitleg">Je gegevens worden pas verstuurd wanneer je de e-mail in je mailprogramma verzendt.</p>
+          <noscript><p class="contact-privacy">Lukt het openen van je mailprogramma niet? Mail rechtstreeks naar <a href="mailto:milo.clerinx@leerling.viio.be">milo.clerinx@leerling.viio.be</a>.</p></noscript>
+        </form>
+
+        <section class="contact-draft" id="mail-draft" aria-label="Je e-mail staat klaar" hidden>
+          <p class="contact-status" id="mail-status" role="status" aria-live="polite"></p>
+          <a id="open-mail-again" class="text-link" href="mailto:milo.clerinx@leerling.viio.be">Open de e-mail opnieuw</a>
+          <details class="contact-fallback">
+            <summary>Mailprogramma opent niet?</summary>
+            <p>Kopieer je bericht en stuur het zelf naar <a href="mailto:milo.clerinx@leerling.viio.be">milo.clerinx@leerling.viio.be</a>.</p>
+            <label for="draft-text">Je klaargezette e-mail</label>
+            <textarea id="draft-text" rows="8" readonly></textarea>
+            <button type="button" class="button button-outline" id="copy-draft">Kopieer bericht</button>
+            <p id="copy-status" role="status" aria-live="polite"></p>
+          </details>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand footer-brand" href="index.html" aria-label="Zonnepit, homepagina">
+          <svg class="brand-sun" viewBox="0 0 76 48" fill="none" aria-hidden="true"><path d="M4 43h68M15 40a23 23 0 0 1 46 0M38 3v9M12 14l7 7M64 14l-7 7M3 29l9 3M73 29l-9 3M25 6l3 8M51 6l-3 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <span>Zonnepit</span>
+        </a>
+        <p class="footer-tagline">Samen voor een warmer Zonnedorp</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navigatie in de voettekst">
+        <a href="index.html">Home</a>
+        <a href="het-verhaal.html">Het verhaal</a>
+        <a href="de-avond.html">De avond</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="ploeg-inschrijven.html">Meedoen</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

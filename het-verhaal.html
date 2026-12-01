@@ -3,178 +3,98 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta
-    name="description"
-    content="Lees hoe de Nacht van Zonnepit begon en uitgroeide tot een benefietavond voor het hele dorp."
-  >
-
+  <meta name="description" content="Lees hoe de Nacht van Zonnepit vijftien jaar geleden begon en uitgroeide tot een benefietavond voor het hele dorp.">
   <title>Het verhaal — Nacht van Zonnepit</title>
-
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/algemeen.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/voettekst.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/het-verhaal.css">
 </head>
-
 <body>
   <a class="skip-link" href="#inhoud">Naar de inhoud</a>
 
   <header class="site-header">
-    <div class="container header-content">
-      <a class="logo" href="index.html">
-        <span class="logo-sun" aria-hidden="true">☀</span>
+    <div class="container header-content header-inner">
+      <a class="logo brand" href="index.html">
+        <span class="story-logo-sun" aria-hidden="true">☀</span>
         Zonnepit
       </a>
-
-      <nav aria-label="Hoofdnavigatie">
+      <nav class="main-nav" aria-label="Hoofdnavigatie">
         <a href="index.html">Home</a>
         <a href="het-verhaal.html" aria-current="page">Het verhaal</a>
         <a href="de-avond.html">De avond</a>
         <a href="sponsors.html">Sponsors</a>
         <a href="ploeg-inschrijven.html">Meedoen</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </div>
   </header>
 
   <main id="inhoud">
-
-    <!-- TITEL EN FOTO -->
-    <section class="story-hero container">
+    <section class="story-hero container" aria-labelledby="verhaal-titel">
       <div class="story-hero-copy">
         <p class="eyebrow">Vijftien jaar verbonden</p>
-
-        <h1>Het verhaal van de Nacht van Zonnepit</h1>
-
-        <p class="story-lead">
-          Vijftien jaar geleden begon het op een terras.
-          Vandaag komt er een heel dorp op af.
-        </p>
+        <h1 id="verhaal-titel">Het verhaal van de Nacht van Zonnepit</h1>
+        <p class="story-lead">Vijftien jaar geleden begon het op een terras. Vandaag komt er een heel dorp op af.</p>
       </div>
-
-      <img
-        class="story-hero-photo"
-        src="verhaal-terras.png"
-        alt="Sfeerbeeld van mensen op een gezellig caféterras."
-        fetchpriority="high"
-      >
+      <img class="story-hero-photo" src="img/verhaal-terras.png" alt="Sfeerbeeld van mensen op een gezellig caféterras met warme lichtjes." fetchpriority="high">
     </section>
 
-    <!-- HOE HET BEGON -->
-    <section class="story-beginning container">
+    <section class="story-beginning container" aria-labelledby="begonnen-titel">
       <div>
-        <h2>Hoe het begon</h2>
-
-        <p>
-          Vijftien jaar geleden zaten een paar mensen op het
-          terras van café De Zonnepit in Zonnedorp. Een buurman
-          had het moeilijk en ze wilden iets doen. Ze zamelden
-          geld in, met niet meer dan een paar tafels en veel
-          goede wil. Dat was de eerste Nacht van Zonnepit.
-        </p>
+        <h2 id="begonnen-titel">Hoe het begon</h2>
+        <p>Vijftien jaar geleden zaten een paar mensen op het terras van café De Zonnepit in Zonnedorp. Een buurman had het moeilijk en ze wilden iets doen. Ze zamelden geld in, met niet meer dan een paar tafels en veel goede wil. Dat was de eerste Nacht van Zonnepit.</p>
       </div>
-
       <blockquote class="story-quote">
-        <p>
-          Het café bestaat niet meer.<br>
-          De naam is gebleven.
-        </p>
+        <p>Het café bestaat niet meer.<br>De naam is gebleven.</p>
       </blockquote>
     </section>
 
     <div class="story-sections container">
-
-      <!-- HOE HET GROEIDE -->
-      <section class="story-row">
-        <img
-          class="story-photo"
-          src="verhaal-tafels.png"
-          alt="Sfeerbeeld van vrijwilligers die de tafels dekken."
-          loading="lazy"
-        >
-
+      <section class="story-row" aria-labelledby="groei-titel">
+        <img class="story-photo" src="img/verhaal-tafels.png" alt="Sfeerbeeld van vrijwilligers die tafels dekken met bloemen en kaarsen." loading="lazy">
         <div class="story-copy">
-          <h2>Hoe het groeide</h2>
-
-          <p>
-            Elk jaar werd de avond een stukje groter. Vorig jaar
-            kwamen meer dan 400 bezoekers en deden 22 ploegen mee.
-            Wat klein begon als een gebaar voor één buurman, is
-            een vaste afspraak geworden voor Zonnedorp en de omgeving.
-          </p>
+          <h2 id="groei-titel">Hoe het groeide</h2>
+          <p>Elk jaar werd de avond een stukje groter. Vorig jaar kwamen meer dan 400 bezoekers en deden 22 ploegen mee. Wat klein begon als een gebaar voor één buurman, is een vaste afspraak geworden voor Zonnedorp en de omgeving.</p>
         </div>
       </section>
 
-      <!-- HET GOEDE DOEL -->
-      <section
-        class="story-row story-row-reverse"
-        id="lichtpuntje"
-      >
-        <img
-          class="story-photo"
-          src="verhaal-bloemen.png"
-          alt="Sfeerbeeld van zonnebloemen en kaarsen op tafel."
-          loading="lazy"
-        >
-
+      <section class="story-row story-row-reverse" id="lichtpuntje" aria-labelledby="doel-titel">
+        <img class="story-photo" src="img/verhaal-bloemen.png" alt="Sfeerbeeld van zonnebloemen en kaarsen op een feestelijke tafel." loading="lazy">
         <div class="story-copy">
-          <h2>Waarvoor we het doen</h2>
-
-          <p>
-            Elk jaar kiezen we een ander lokaal goed doel.
-            De opbrengst van de avond gaat daar naartoe.
-            Dit jaar, de vijftiende keer, is dat vzw Lichtpuntje,
-            die zich inzet tegen eenzaamheid bij ouderen
-            in onze regio.
-          </p>
+          <h2 id="doel-titel">Waarvoor we het doen</h2>
+          <p>Elk jaar kiezen we een ander lokaal goed doel. De opbrengst van de avond gaat daar naartoe. Dit jaar, de vijftiende keer, is dat vzw Lichtpuntje, die zich inzet tegen eenzaamheid bij ouderen in onze regio.</p>
         </div>
       </section>
 
-      <!-- ORGANISATIE -->
-      <section class="story-row">
-        <img
-          class="story-photo"
-          src="verhaal-vrijwilligers.png"
-          alt="Sfeerbeeld van vrijwilligers die samen de avond voorbereiden."
-          loading="lazy"
-        >
-
+      <section class="story-row" aria-labelledby="vrijwilligers-titel">
+        <img class="story-photo" src="img/verhaal-vrijwilligers.png" alt="Sfeerbeeld van vrijwilligers die samen de benefietavond voorbereiden." loading="lazy">
         <div class="story-copy">
-          <h2>Wie het organiseert</h2>
-
-          <p>
-            Feestcomité Nacht van Zonnepit vzw is een groep
-            vrijwilligers uit Zonnedorp. Wij zorgen voor de zaal,
-            het eten, de muziek en het programma. Jij zorgt,
-            met je ploeg, voor de sfeer.
-          </p>
-
-          <a class="button" href="ploeg-inschrijven.html">
-            Schrijf je ploeg in
-          </a>
+          <h2 id="vrijwilligers-titel">Wie het organiseert</h2>
+          <p>Feestcomité Nacht van Zonnepit vzw is een groep vrijwilligers uit Zonnedorp. Wij zorgen voor de zaal, het eten, de muziek en het programma. Jij zorgt, met je ploeg, voor de sfeer.</p>
+          <a class="button" href="ploeg-inschrijven.html">Schrijf je ploeg in</a>
         </div>
       </section>
-
     </div>
   </main>
 
-  <!-- VOETTEKST -->
   <footer class="site-footer">
-    <div class="container footer-content">
+    <div class="container footer-content footer-inner">
       <div>
-        <a class="logo footer-logo" href="index.html">
-          <span class="logo-sun" aria-hidden="true">☀</span>
+        <a class="logo brand footer-logo footer-brand" href="index.html">
+          <span class="story-logo-sun" aria-hidden="true">☀</span>
           Zonnepit
         </a>
-
-        <p class="footer-tagline">
-          Samen voor een warmer Zonnedorp
-        </p>
+        <p class="footer-tagline">Samen voor een warmer Zonnedorp</p>
       </div>
-
-      <nav aria-label="Navigatie voettekst">
+      <nav class="footer-nav" aria-label="Navigatie voettekst">
         <a href="index.html">Home</a>
-        <a href="het-verhaal.html">Het verhaal</a>
+        <a href="het-verhaal.html" aria-current="page">Het verhaal</a>
         <a href="de-avond.html">De avond</a>
         <a href="sponsors.html">Sponsors</a>
         <a href="ploeg-inschrijven.html">Meedoen</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </div>
   </footer>

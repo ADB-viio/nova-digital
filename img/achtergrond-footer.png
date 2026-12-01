@@ -1,0 +1,9 @@
+/* De afbeelding heeft een transparante bovenkant met een golvende rand. */
+.site-footer { background-image: url('../img/achtergrond-footer.png'); background-size: 100% 100%; background-position: center; background-repeat: no-repeat; color: var(--cream); padding-top: 145px; padding-bottom: 42px; }
+.footer-inner { display: flex; align-items: flex-end; justify-content: space-between; gap: 35px; }
+.footer-brand { color: var(--cream); }
+.footer-brand .brand-sun { color: var(--gold-light); }
+.footer-tagline { margin-top: 14px; color: var(--gold-light); font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 14px 22px; padding-bottom: 4px; }
+.footer-nav a { padding-block: 8px; color: var(--cream); font-size: 0.88rem; text-decoration: none; }
+

@@ -1,0 +1,37 @@
+/* Nacht van Zonnepit — algemene opmaak. Afbeeldingen staan in ../img/. */
+
+:root {
+  --cream: #fffaf0;
+  --green: #0b3d2f;
+  --green-dark: #072f25;
+  --gold: #bd821c;
+  --gold-light: #f4c65d;
+  --text: #263f36;
+  --line: #e7d9bc;
+  --page-width: 1180px;
+  --font-body: Arial, Helvetica, sans-serif;
+  --font-heading: Georgia, 'Times New Roman', serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--text); font-family: var(--font-body); font-size: 1rem; line-height: 1.65; }
+a { color: inherit; text-underline-offset: 0.25em; }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; }
+svg { display: block; flex: 0 0 auto; }
+h1, h2, p, dl, dd { margin: 0; }
+h1, h2 { color: var(--green-dark); font-family: var(--font-heading); font-weight: 400; }
+.container { width: min(var(--page-width), calc(100% - 80px)); margin-inline: auto; }
+.skip-link { position: absolute; top: 12px; left: 12px; z-index: 5; padding: 10px 18px; background: var(--green); color: var(--cream); transform: translateY(-180%); }
+.skip-link:focus { transform: translateY(0); }
+
+/* Navigatie */
+.site-header { border-bottom: 1px solid var(--line); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; min-height: 92px; padding-block: 16px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; color: var(--green-dark); text-decoration: none; font-family: var(--font-heading); font-size: 2.4rem; line-height: 1; letter-spacing: -0.055em; }
+.brand-sun { width: 66px; height: 44px; color: var(--gold); }
+.main-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 28px; }
+.main-nav a { padding-block: 8px; text-decoration: none; font-size: 0.9rem; }
+.main-nav a[aria-current='page'] { box-shadow: 0 2px 0 var(--gold); }
+.main-nav a:hover, .footer-nav a:hover { text-decoration: underline; }
+
