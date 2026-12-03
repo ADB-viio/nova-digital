@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Schrijf je ploeg in voor de Nacht van Zonnepit. Laat ons weten met wie je komt, zodat we de tafels kunnen indelen.">
+  <meta name="theme-color" content="#0b3d2f">
+  <title>Schrijf je ploeg in — Nacht van Zonnepit</title>
+  <link rel="stylesheet" href="css/algemeen.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/voettekst.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/meedoen.css">
+  <script src="js/inschrijving.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhoud">Naar de inhoud</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Zonnepit, homepagina">
+        <svg class="brand-sun" viewBox="0 0 76 48" fill="none" aria-hidden="true"><path d="M4 43h68M15 40a23 23 0 0 1 46 0M38 3v9M12 14l7 7M64 14l-7 7M3 29l9 3M73 29l-9 3M25 6l3 8M51 6l-3 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <span>Zonnepit</span>
+      </a>
+      <nav class="main-nav" aria-label="Hoofdnavigatie">
+        <a href="index.html">Home</a>
+        <a href="het-verhaal.html">Het verhaal</a>
+        <a href="de-avond.html">De avond</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="ploeg-inschrijven.html" aria-current="page">Meedoen</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="inhoud">
+
+    <section class="signup-hero container" aria-labelledby="inschrijven-titel">
+      <div>
+        <p class="eyebrow">Nacht van Zonnepit</p>
+        <h1 id="inschrijven-titel">Schrijf je ploeg in</h1>
+        <p class="signup-lead">Een ploeg bestaat uit vrienden, familie of collega's die samen aan de avond deelnemen. Via deze pagina laat je ons weten wie er komt en met wie. Zo kunnen wij de tafels op voorhand indelen.</p>
+      </div>
+      <img class="signup-photo" src="img/foto-home.png" alt="Sfeerbeeld van een ploeg vrienden aan een feestelijk gedekte tafel." fetchpriority="high">
+    </section>
+
+    <section class="signup-steps container" aria-labelledby="stappen-titel">
+      <h2 id="stappen-titel">Zo werkt het</h2>
+      <ol>
+        <li><span aria-hidden="true">1</span><p>Je vult het formulier in met de gegevens van je ploeg.</p></li>
+        <li><span aria-hidden="true">2</span><p>Je krijgt van ons een bevestiging.</p></li>
+        <li><span aria-hidden="true">3</span><p>Wij delen op voorhand de tafels in.</p></li>
+      </ol>
+    </section>
+
+    <section class="signup-form-section container" aria-labelledby="ploeggegevens-titel">
+      <div class="contact-form-area signup-form-area">
+        <h2 id="ploeggegevens-titel">Gegevens van je ploeg</h2>
+        <p class="contact-form-intro" id="inschrijving-uitleg">Velden met een * zijn verplicht. De knop zet je inschrijvingsmail klaar. Verstuur die zelf in je mailprogramma; daarna kunnen wij je inschrijving bevestigen.</p>
+        <form id="signup-form" action="mailto:milo.clerinx@leerling.viio.be" method="post" enctype="text/plain" aria-describedby="inschrijving-uitleg ploeg-privacy">
+          <div class="contact-field">
+            <label for="ploegnaam">Ploegnaam *</label>
+            <input id="ploegnaam" name="ploegnaam" type="text" maxlength="100" required aria-describedby="ploegnaam-error">
+            <p class="field-error" id="ploegnaam-error" hidden></p>
+          </div>
+          <div class="contact-field-row">
+            <div class="contact-field">
+              <label for="naam">Naam contactpersoon *</label>
+              <input id="naam" name="naam" type="text" autocomplete="name" maxlength="100" required aria-describedby="naam-error">
+              <p class="field-error" id="naam-error" hidden></p>
+            </div>
+            <div class="contact-field">
+              <label for="email">E-mailadres *</label>
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="email-error">
+              <p class="field-error" id="email-error" hidden></p>
+            </div>
+          </div>
+          <div class="contact-field signup-count-field">
+            <label for="aantal">Aantal personen *</label>
+            <input id="aantal" name="aantal" type="number" inputmode="numeric" min="1" step="1" required aria-describedby="aantal-hint aantal-error">
+            <p class="field-hint" id="aantal-hint">Tel de contactpersoon ook mee.</p>
+            <p class="field-error" id="aantal-error" hidden></p>
+          </div>
+          <div class="contact-field">
+            <label for="opmerkingen">Opmerkingen <span class="signup-optional">(optioneel)</span></label>
+            <textarea id="opmerkingen" name="opmerkingen" rows="5" maxlength="1000" aria-describedby="opmerkingen-hint opmerkingen-error"></textarea>
+            <p class="field-hint" id="opmerkingen-hint">Maximaal 1.000 tekens.</p>
+            <p class="field-error" id="opmerkingen-error" hidden></p>
+          </div>
+          <p class="signup-cost">Inschrijvingskost en betaalwijze: nog te bepalen.</p>
+          <p class="contact-validation-summary" id="validation-summary" role="alert" hidden></p>
+          <button class="button contact-submit" type="submit">Verstuur inschrijving</button>
+          <p class="contact-privacy" id="ploeg-privacy">We gebruiken de gegevens van je ploeg enkel om de avond te organiseren, bijvoorbeeld om tafels in te delen. We geven ze niet door aan anderen.</p>
+          <noscript><p class="contact-privacy">Je kunt ook rechtstreeks mailen naar <a href="mailto:milo.clerinx@leerling.viio.be">milo.clerinx@leerling.viio.be</a>. Vermeld je ploegnaam, contactpersoon, e-mailadres en aantal personen.</p></noscript>
+        </form>
+
+        <section class="contact-draft" id="mail-draft" aria-label="Je inschrijvingsmail staat klaar" hidden>
+          <p class="contact-status" id="mail-status" role="status" aria-live="polite"></p>
+          <a class="text-link" id="open-mail-again" href="mailto:milo.clerinx@leerling.viio.be">Open de inschrijvingsmail opnieuw</a>
+          <details class="contact-fallback">
+            <summary>Mailprogramma opent niet?</summary>
+            <p>Kopieer je inschrijving en stuur deze zelf naar <a href="mailto:milo.clerinx@leerling.viio.be">milo.clerinx@leerling.viio.be</a>.</p>
+            <label for="draft-text">Je klaargezette inschrijving</label>
+            <textarea id="draft-text" rows="9" readonly></textarea>
+            <button type="button" class="button button-outline" id="copy-draft">Kopieer inschrijving</button>
+            <p id="copy-status" role="status" aria-live="polite"></p>
+          </details>
+        </section>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand footer-brand" href="index.html" aria-label="Zonnepit, homepagina">
+          <svg class="brand-sun" viewBox="0 0 76 48" fill="none" aria-hidden="true"><path d="M4 43h68M15 40a23 23 0 0 1 46 0M38 3v9M12 14l7 7M64 14l-7 7M3 29l9 3M73 29l-9 3M25 6l3 8M51 6l-3 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <span>Zonnepit</span>
+        </a>
+        <p class="footer-tagline">Samen voor een warmer Zonnedorp</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navigatie in de voettekst">
+        <a href="index.html">Home</a>
+        <a href="het-verhaal.html">Het verhaal</a>
+        <a href="de-avond.html">De avond</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="ploeg-inschrijven.html" aria-current="page">Meedoen</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+/* SPONSORS — bedrijfsnamen blijven zichtbaar tot de officiële logo's beschikbaar zijn. */
+.sponsor-hero { display: grid; grid-template-columns: 1.6fr 0.8fr; align-items: center; gap: 40px; padding-block: 30px 35px; }
+.sponsor-hero h1 { font-size: clamp(3.2rem, 6.5vw, 5.6rem); line-height: 1.05; }
+.sponsor-lead { max-width: 630px; font-size: 1.2rem; }
+.sponsor-flower { display: block; width: 100%; height: 300px; object-fit: contain; }
+.sponsor-section { padding-block: 18px 24px; }
+.sponsor-section h2, .sponsor-invitation h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; letter-spacing: -0.035em; margin-bottom: 14px; }
+.sponsor-section > p { font-size: 1.1rem; }
+.sponsor-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; list-style: none; padding: 0; margin: 25px 0 0; }
+.sponsor-grid-featured { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sponsor-tile { display: flex; flex-direction: column; justify-content: center; align-items: center; min-width: 0; min-height: 155px; padding: 26px 24px; border: 1px solid var(--line); border-radius: 9px; text-align: center; }
+.sponsor-grid-featured .sponsor-tile { min-height: 220px; }
+.sponsor-tile h3 { margin: 0; font: 400 clamp(1.45rem, 2.6vw, 2rem)/1.15 var(--font-heading); letter-spacing: -0.03em; color: var(--green-dark); }
+.sponsor-grid-featured h3 { max-width: 240px; }
+.sponsor-divider { width: 34px; height: 1px; background: var(--gold); margin-block: 18px 13px; }
+.sponsor-tile p { font-size: 1rem; }
+.sponsor-invitation { display: grid; grid-template-columns: 0.5fr 1.7fr; align-items: center; gap: 38px; padding-block: 35px 20px; }
+.sponsor-invitation > img { display: block; width: 100%; max-height: 255px; object-fit: contain; transform: rotate(-15deg); }
+.sponsor-invitation p { margin-bottom: 24px; font-size: 1.1rem; }
+.sponsor-invitation .button { overflow-wrap: anywhere; max-width: 100%; }
+@media (max-width: 900px) {
+  .sponsor-grid-featured { gap: 14px; }
+  .sponsor-tile { padding-inline: 18px; }
+  .sponsor-invitation { grid-template-columns: 0.45fr 1.7fr; gap: 25px; }
+}
+@media (max-width: 680px) {
+  .sponsor-hero { grid-template-columns: minmax(0, 1fr); gap: 15px; padding-block: 28px; }
+  .sponsor-hero h1 { font-size: clamp(3rem, 12vw, 4.8rem); }
+  .sponsor-lead { font-size: 1.05rem; }
+  .sponsor-flower { width: 190px; height: 190px; justify-self: end; }
+  .sponsor-grid, .sponsor-grid-featured { grid-template-columns: minmax(0, 1fr); gap: 15px; }
+  .sponsor-tile, .sponsor-grid-featured .sponsor-tile { min-height: 160px; }
+  .sponsor-tile h3 { font-size: 1.7rem; }
+  .sponsor-invitation { grid-template-columns: minmax(0, 1fr); gap: 20px; padding-top: 20px; }
+  .sponsor-invitation > img { width: 140px; max-height: 160px; }
+  .sponsor-invitation p { font-size: 1rem; }
+}

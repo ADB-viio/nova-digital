@@ -1,49 +1,57 @@
-/* Titel en sfeerfoto */
-.hero { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; gap: 44px; padding-top: 18px; padding-bottom: 42px; }
-.hero-copy { align-self: center; padding-block: 42px 12px; }
-.eyebrow { font-family: var(--font-body); font-size: 0.85rem; font-weight: 500; letter-spacing: 0.24em; line-height: 1.5; text-transform: uppercase; color: var(--gold); }
-h1 { margin-top: 20px; margin-bottom: 24px; font-size: clamp(3.5rem, 6.8vw, 6.2rem); line-height: 0.99; letter-spacing: -0.065em; }
-.hero-intro { max-width: 480px; font-size: 1.12rem; line-height: 1.6; }
-.event-details { display: grid; gap: 12px; margin-top: 28px; margin-bottom: 30px; }
-.event-details p { display: flex; align-items: flex-start; gap: 12px; font-size: 0.94rem; }
-.event-details svg { width: 21px; height: 24px; stroke: var(--green); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.address-break { display: none; }
-.hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
-.button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 12px 25px; border: 1px solid var(--green); border-radius: 999px; background: var(--green); color: var(--cream); font-size: 0.95rem; font-weight: 600; line-height: 1.4; text-align: center; text-decoration: none; transition: background-color 160ms ease, color 160ms ease; }
-.button:hover { background: var(--green-dark); }
-.button-outline { background: transparent; color: var(--green); }
-.button-outline:hover { background: var(--green); color: var(--cream); }
-.hero-visual { position: relative; min-height: 610px; overflow: hidden; border-radius: 260px 0 0 0; background-color: var(--green); background-image: url('../img/foto-home.png'); background-size: cover; background-position: 48% center; }
-.edition-badge { position: absolute; top: 28px; right: 22px; display: grid; place-content: center; width: 112px; height: 112px; border-radius: 50%; background: var(--gold-light); color: var(--green-dark); text-align: center; font-family: var(--font-heading); font-size: 1.25rem; line-height: 1.1; transform: rotate(8deg); }
-.edition-badge span { font-size: 2.9rem; }
-.edition-badge sup { font-size: 1.25rem; }
+/* Tablet */
+@media (max-width: 980px) {
+  .container { width: calc(100% - 48px); }
+  .header-inner { gap: 20px; }
+  .brand { font-size: 2rem; }
+  .brand-sun { width: 52px; }
+  .main-nav { gap: 16px; }
+  .main-nav a { font-size: 0.88rem; }
+  .hero { gap: 24px; }
+  .hero-copy { padding-top: 24px; }
+  .hero-visual { min-height: 590px; border-top-left-radius: 200px; }
+  .edition-badge { width: 88px; height: 88px; right: 14px; top: 20px; font-size: 1.05rem; }
+  .edition-badge span { font-size: 2.3rem; }
+  .participation-card { padding: 24px 20px; }
+  .participation-card h2 { font-size: 1.4rem; }
+  .footer-inner { align-items: flex-start; flex-direction: column; gap: 20px; }
+}
 
-/* Opbrengst: het bedrag en de datum staan in index.html. */
-.fundraising { position: relative; isolation: isolate; background-color: var(--green); background-image: url('../img/achtergrond-teller.png'); background-position: center; background-size: cover; color: var(--cream); }
-.fundraising::before { position: absolute; inset: 0; z-index: -1; content: ''; background: linear-gradient(90deg, rgb(7 47 37 / 20%), rgb(7 47 37 / 55%) 34%, transparent 76%); }
-.fundraising-inner { min-height: 235px; display: flex; align-items: center; padding-block: 28px; }
-.fundraising-copy { margin-left: 12%; }
-.fundraising .eyebrow { color: var(--gold-light); }
-.fundraising-amount { margin-top: 4px; color: var(--gold-light); font-family: var(--font-heading); font-size: clamp(3.2rem, 6vw, 4.6rem); line-height: 1.2; font-variant-numeric: tabular-nums; }
-.fundraising-beneficiary { margin-top: 2px; font-size: 1.14rem; }
-.fundraising-updated { margin-top: 8px; color: #e1e7db; font-size: 0.8rem; }
+/* Telefoon */
+@media (max-width: 680px) {
+  .container { width: calc(100% - 36px); }
+  .header-inner { flex-direction: column; align-items: flex-start; gap: 12px; padding-block: 16px 14px; }
+  .main-nav { width: 100%; column-gap: 18px; row-gap: 2px; }
+  .main-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 30px; padding-top: 16px; padding-bottom: 28px; }
+  .hero-copy { padding-block: 18px 0; }
+  h1 { font-size: clamp(3.3rem, 15vw, 5.4rem); }
+  .hero-intro { font-size: 1.05rem; }
+  .hero-visual { min-height: 0; height: auto; aspect-ratio: 1.13; border-top-left-radius: 48%; background-position: center; }
+  .edition-badge { width: 92px; height: 92px; top: 20px; right: 20px; }
+  .address-break { display: initial; }
+  .hero-actions { gap: 10px; }
+  .button { padding-inline: 21px; }
+  .fundraising { background-position: 66% center; }
+  .fundraising::before { background: rgb(7 47 37 / 48%); }
+  .fundraising-inner { min-height: 220px; }
+  .fundraising-copy { margin-left: 5%; }
+  .introduction { padding-top: 40px; }
+  .introduction > p { font-size: 1rem; }
+  .statistics { margin-top: 30px; margin-bottom: 32px; }
+  .statistics > div { padding-inline: 8px; }
+  .statistics dt { font-size: 0.88rem; line-height: 1.4; }
+  .statistics dd { font-size: 2.8rem; }
+  .participation { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .participation-card { padding: 28px; }
+  .participation-card h2 { font-size: 1.65rem; }
+  .site-footer { padding-top: 105px; padding-bottom: 32px; background-size: auto 100%; }
+  .footer-tagline { max-width: 280px; line-height: 1.8; }
+  .footer-nav { gap: 4px 20px; }
+  .footer-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+}
 
-/* Inleiding en cijfers */
-.introduction { padding-top: 60px; text-align: center; }
-.introduction h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.2; letter-spacing: -0.04em; }
-.introduction > p { max-width: 890px; margin: 20px auto 0; font-size: 1.06rem; }
-.statistics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 950px; margin: 38px auto 44px; }
-.statistics > div { display: flex; flex-direction: column; align-items: center; padding: 0 18px; }
-.statistics > div + div { border-left: 1px solid var(--line); }
-.statistics dt { font-size: 0.98rem; }
-.statistics dd { order: -1; color: var(--gold); font-family: var(--font-heading); font-size: clamp(2.8rem, 5.5vw, 4.5rem); line-height: 1.2; margin-bottom: 4px; }
-
-/* De drie doorverwijzingen */
-.participation { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding-bottom: 30px; }
-.participation-card { display: flex; flex-direction: column; align-items: flex-start; padding: 30px 28px; border: 1px solid var(--line); border-radius: 10px; }
-.card-icon { width: 47px; height: 47px; margin-bottom: 18px; stroke: var(--gold); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.participation-card h2 { margin-bottom: 12px; font-size: 1.6rem; line-height: 1.15; letter-spacing: -0.03em; }
-.participation-card p { margin-bottom: 22px; font-size: 1rem; }
-.text-link { margin-top: auto; padding-block: 5px; font-size: 0.94rem; font-weight: 600; text-decoration-thickness: 1px; }
-.text-link:hover { color: var(--green-dark); text-decoration-thickness: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .button { transition: none; }
+}
 
